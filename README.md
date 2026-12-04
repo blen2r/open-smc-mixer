@@ -11,10 +11,10 @@ DAW and CC modes, pages, a Shift layer, device templates and a web editor, for a
 </p>
 
 > **No maintenance, no support.** This is one person's firmware for their own SMC-Mixer, shared
-> as it is. Issues are off. Pull requests may be reviewed when there is time, which may be never;
+> as it is. Issues and pull requests may be reviewed when there is time, which may be never;
 > pull requests that add [device templates](editor/templates/README.md) are the most welcome.
 > This is not meant to be the place for every SMC-Mixer firmware: fork it and make your own on
-> top of it, that is what it is for.
+> top of it if you would like.
 >
 > Replacing your mixer's firmware is at your own risk. The way back to the stock firmware exists
 > but has only been tested in simulation (see [Back to stock](#back-to-stock)).
